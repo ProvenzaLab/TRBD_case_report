@@ -2,7 +2,7 @@
 
 This repository contains the analysis code accompanying the paper
 **[Longitudinal multimodal neural and behavioral monitoring in psychiatric disorders](https://www.medrxiv.org/content/10.64898/2026.12.10.26369886v1)**
-by Merk et al., available on medRxiv.
+available on medRxiv.
 
 ## Analysis files
 
