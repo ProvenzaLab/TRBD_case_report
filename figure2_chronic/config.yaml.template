@@ -1,0 +1,15 @@
+# Study configuration derived from copied workbook and participant metadata.
+patient_id: "TRBD001"
+hemisphere: "right"
+timezone: "US/Eastern"
+analysis_end_date: "{{PRIVATE_VALUE_011}}"
+clinical_score_overrides: []
+paths:
+  trbd_clinical_scores_dir: "../figure1_overview/clinical_score_timeline"
+  datalake_project_root: "/mnt/datalake/TRBD-53761"
+  results_dir: "results"
+statistics:
+  block_days: 7
+  n_permutations: 10000
+  seed: 53761
+  sensitivity_block_days: [14, 28]
